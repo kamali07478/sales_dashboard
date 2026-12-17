@@ -1,5 +1,9 @@
 # Sales & Retail Trends Dashboard
 
+![Dashboard 1](dashboard1.png)
+
+![Dashboard 2](dashboard2.png)
+
 An interactive dashboard built with Python and Streamlit to analyze sales and profit trends from a retail superstore dataset.
 
 ## Features
